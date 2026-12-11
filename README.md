@@ -20,6 +20,14 @@
 
 Claude Fable 5.2 examples: 307 live works you can open (browser games, 3D worlds, web apps, animation) and 177 video demos, every link checked 2026-12-11. Updated daily; a ⭐ keeps it coming.
 
+## 🛍️ Fable Shelf
+
+Every entry on a product shelf: search, category filters, themes, and a detail view with a Try it link.
+
+**[Browse Fable Shelf](https://luu-duc-trung.github.io/awesome-fable-5.2/)** — made by [Luu Duc Trung](https://x.com/luu_duc_trung).
+
+Run it locally from the repo root with `python3 -m http.server 4173`, then open `http://127.0.0.1:4173`. After list edits, regenerate the catalog with `python3 scripts/build_catalog.py`.
+
 ## 📑 Contents
 
 [⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 150 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 65 · [🧰 Web Pages & Tools](#-web-pages--tools) 70 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 22 · [📺 Video-only Demos](#-video-only-demos) 177 · [🤝 Contributing](#-contributing)

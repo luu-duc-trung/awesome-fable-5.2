@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="glass">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fable Shelf — things made with Claude Fable 5.2</title>
+  <meta name="description" content="A product shelf of every live work and video demo in Awesome Fable 5.2. Search, filter, and open any piece.">
+  <meta name="theme-color" content="#09080f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    try {
+      var theme = localStorage.getItem("fable-shelf-theme");
+      var allowed = ["glass", "daylight", "ink", "ember", "tide"];
+      if (allowed.indexOf(theme) !== -1) {
+        document.documentElement.setAttribute("data-theme", theme);
+      }
+    } catch (err) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Skip to works</a>
+
+  <div id="page">
+    <header class="chrome top">
+      <div class="wrap mast">
+        <div class="brand">
+          <p class="eyebrow">Awesome Fable 5.2</p>
+          <h1>Fable Shelf</h1>
+          <span class="rule" aria-hidden="true"></span>
+          <p class="deck">Things people built with Claude Fable 5.2, set out like a shop. Every work in the list, nothing left in the back room.</p>
+        </div>
+        <div class="mast-meta">
+          <p><strong id="hero-count">—</strong> <span>on the shelf</span></p>
+          <p class="quiet">Updated <time id="hero-updated" datetime="2026-12-11">2026-12-11</time></p>
+          <p class="quiet">List by <a href="https://github.com/fengyiqicoder/awesome-fable-5.2">fengyiqicoder</a></p>
+        </div>
+      </div>
+
+      <div class="wrap tools">
+        <div class="search">
+          <label class="sr" for="q">Search works</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="search-icon"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 16.5 20 20.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <input id="q" type="search" placeholder="Search works, makers, descriptions" autocomplete="off" enterkeyhint="search">
+          <button type="button" id="q-clear" class="text-btn" hidden>Clear</button>
+        </div>
+        <label class="sort">
+          <span class="sr">Sort</span>
+          <select id="sort">
+            <option value="original">Original order</option>
+            <option value="az">A – Z</option>
+            <option value="category">Category</option>
+            <option value="loved">Most loved</option>
+            <option value="newest">Newest</option>
+          </select>
+        </label>
+        <div class="view" role="group" aria-label="Layout">
+          <button type="button" id="view-grid" aria-pressed="true">Grid</button>
+          <button type="button" id="view-list" aria-pressed="false">List</button>
+        </div>
+        <button type="button" class="settings-open" id="settings-open" aria-haspopup="dialog" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          Settings
+        </button>
+      </div>
+
+      <div class="wrap chip-row">
+        <div class="chips" id="chips" role="toolbar" aria-label="Categories"></div>
+      </div>
+    </header>
+
+    <main id="catalog" class="wrap catalog" tabindex="-1">
+      <p class="status" id="status" aria-live="polite">Loading the shelf…</p>
+      <div id="results" class="results"></div>
+    </main>
+
+    <footer class="chrome site-foot">
+      <div class="wrap foot-grid">
+        <p>Fable Shelf reads <a href="https://github.com/fengyiqicoder/awesome-fable-5.2">Awesome Fable 5.2</a> by fengyiqicoder. The list is <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>. The works belong to their makers.</p>
+        <p>Shelf by <a href="https://x.com/luu_duc_trung">Luu Duc Trung</a></p>
+      </div>
+    </footer>
+  </div>
+
+  <div class="dock" id="dock">
+    <button type="button" id="zen" aria-pressed="false" aria-label="Zen mode" title="Zen mode">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 8.5v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      <span>Zen</span>
+    </button>
+    <button type="button" id="full" aria-pressed="false" aria-label="Fullscreen" title="Fullscreen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5M15 4h5v5M20 15v5h-5M4 15v5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Full</span>
+    </button>
+  </div>
+
+  <div class="overlay" id="settings" hidden>
+    <div class="panel" role="dialog" aria-modal="true" aria-labelledby="settings-title" tabindex="-1">
+      <div class="panel-head">
+        <h2 id="settings-title">Settings</h2>
+        <button type="button" class="icon-btn" id="settings-close" aria-label="Close settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <p class="panel-lead">The shelf remembers your theme on this browser.</p>
+      <div class="theme-list" id="themes" role="radiogroup" aria-label="Theme"></div>
+
+      <section class="about" aria-label="About">
+        <h3>About</h3>
+        <p class="about-name">Luu Duc Trung</p>
+        <p>Product Designer</p>
+        <p><a href="https://fb.com/luuductrung" target="_blank" rel="noopener noreferrer">fb.com/luuductrung</a></p>
+        <p><a href="https://x.com/luu_duc_trung" target="_blank" rel="noopener noreferrer">x.com/luu_duc_trung</a></p>
+        <p class="about-meta">Version <span id="about-version">1.0.0</span></p>
+        <p class="about-meta">Latest update <time id="about-updated" datetime="2026-12-11">2026-12-11</time></p>
+        <p class="about-note">Parsed from <a href="https://github.com/fengyiqicoder/awesome-fable-5.2">Awesome Fable 5.2</a> by fengyiqicoder. Forked and shelved by Luu Duc Trung.</p>
+      </section>
+      <p class="keys">/ to search · Esc to close</p>
+    </div>
+  </div>
+
+  <div class="overlay modal-overlay" id="modal" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1">
+      <button type="button" class="icon-btn sheet-close" id="modal-close" aria-label="Close details">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+      <div class="sheet-media" id="modal-media"></div>
+      <div class="sheet-copy">
+        <p class="kicker" id="modal-kicker"></p>
+        <h2 id="modal-title"></h2>
+        <p class="byline" id="modal-byline"></p>
+        <p class="lede" id="modal-desc"></p>
+        <ul class="tag-row" id="modal-tags"></ul>
+        <p class="hint" id="modal-hint" hidden></p>
+        <div class="actions" id="modal-actions"></div>
+        <div class="pager">
+          <button type="button" id="modal-prev">Previous</button>
+          <button type="button" id="modal-next">Next</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <noscript>
+    <p class="noscript">Fable Shelf needs JavaScript to load the catalog. The same list is in README.md.</p>
+  </noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>
