@@ -1,0 +1,50 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Assemble site
+        run: |
+          python3 scripts/build_catalog.py
+          rm -rf _site
+          mkdir -p _site/data _site/fonts _site/assets
+          cp index.html styles.css app.js favicon.svg _site/
+          cp data/catalog.json _site/data/catalog.json
+          cp -a fonts/. _site/fonts/
+          cp -a assets/gifs _site/assets/gifs
+          touch _site/.nojekyll
+          test -s _site/data/catalog.json
+          test -s _site/index.html
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
