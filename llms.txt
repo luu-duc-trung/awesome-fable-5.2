@@ -1,0 +1,75 @@
+# Fable List
+
+> A hand-checked index of 307 live works and 177 video demos that 288 creators built with Claude Fable 5.2 (Anthropic, released 2026-11-09): browser games, 3D worlds, web tools and code-driven films. Every link is opened before it is added; updated every 12 hours. Last updated 2026-12-11.
+
+Each work has a detail page with the creator, the live link, the original X post, like count and a GIF preview. The site is available in 10 languages (/zh/, /zh-tw/, /ja/, /ko/, /es/, /pt/, /fr/, /de/, /ru/). Source list: https://github.com/fengyiqicoder/awesome-fable-5.2
+
+## Sections
+
+- [Games](https://fablelist.000ooo.ooo/games/): 150 entries
+- [3D Worlds & Scenes](https://fablelist.000ooo.ooo/3d-worlds/): 65 entries
+- [Web Pages & Tools](https://fablelist.000ooo.ooo/web-and-tools/): 70 entries
+- [Animation & Film](https://fablelist.000ooo.ooo/animation/): 22 entries
+- [Video Demos](https://fablelist.000ooo.ooo/video-demos/): 177 entries
+
+## Facts
+
+- What is Claude Fable 5.2? Claude Fable 5.2 is an AI model from Anthropic, released on 2026-11-09. Within days people used it to build complete browser games, 3D worlds, tools and code-driven films from prompts. Fable List tracks them: 307 live works and 177 video demos from 288 creators so far.
+- What have people built with Claude Fable 5.2? By section: Games 150, 3D Worlds & Scenes 65, Web Pages & Tools 70, Animation & Film 22, Video Demos 177. The most-liked entry is Anthropic: pre-release projects by @claudeai, with 42,964 likes on X.
+- How much does it cost to build something with Claude Fable 5.2? It varies a lot. In their own posts, creators report about $30 of API tokens and 1 h 18 min for Go for Launch, a one-prompt rocket game, and an estimated $2,618 for an overnight build of Rome, AD 320. Most runs fall between minutes and many hours.
+- Where can I find the prompts behind these works? 38 creators published their own prompts; those cards link straight to them, free. For the other works, Fable List wrote 210 prompts reconstructed from each work's code or video and packaged them as one Claude Skill.
+- How is the list checked and updated? Every link is opened before it is added. The list refreshes every 12 hours with new works and current like counts from X, and anyone can submit a work on GitHub.
+
+## Most-liked works
+
+- [Anthropic: pre-release projects](https://fablelist.000ooo.ooo/w/anthropic-pre-release-projects/): by @claudeai, 42,964 likes, Video Demos. What Fable 5.2 and Mythos 5.2 built across fields during testing.
+- [Starry Nightrider](https://fablelist.000ooo.ooo/w/starry-nightrider/): by @ebbyamir, 17,930 likes, Games. Van Gogh riding through his Starry Night, as a game.
+- [Saltline — first-person shooter](https://fablelist.000ooo.ooo/w/saltline-first-person-shooter/): by @felixrieseberg, 15,101 likes, Games. By an Anthropic engineer. One-shot prompts, no human feedback, 8 hours, ~$550. Models, sounds and textures all generated in code.
+- [A 3D film explaining Zeno's paradox](https://fablelist.000ooo.ooo/w/a-3d-film-explaining-zeno-s-paradox/): by @anxuanng, 9,896 likes, Video Demos.
+- [A symphony shaped like a training run](https://fablelist.000ooo.ooo/w/a-symphony-shaped-like-a-training-run/): by @imjustnewatai, 9,646 likes, Video Demos.
+- [Uno com Escada: a Fiat Uno with a ladder on a race circuit](https://fablelist.000ooo.ooo/w/uno-com-escada-a-fiat-uno-with-a/): by @ViktorKav, 9,177 likes, Games. Drive a 1996 Uno Mille with a ladder on the roof around a circuit. One 603 KB HTML file with no engine, 3D library or textures; the car, forest, sky and engine sound all come from code.
+- [Oil Paint — hand-painted game](https://fablelist.000ooo.ooo/w/oil-paint-hand-painted-game/): by @BlendiByl, 8,006 likes, Games. Made in under an hour. Every frame is about 1.5 million brush strokes, running at 200 fps in a browser tab. Open source.
+- [CROSSTOWN — open-world New York (early preview)](https://fablelist.000ooo.ooo/w/crosstown-open-world-new-york-early-preview/): by @mattshumer_, 7,485 likes, Games. "Rockstar took 8 years. Fable 5.2 is gonna do it in 7 days." Only part of the city is in so far; press B to send feedback.
+- [2D blueprints turned into 3D walkthroughs](https://fablelist.000ooo.ooo/w/2d-blueprints-turned-into-3d-walkthroughs/): by @everestchris6, 7,334 likes, Video Demos.
+- [It can actually design](https://fablelist.000ooo.ooo/w/it-can-actually-design/): by @dominikmartn, 7,224 likes, Video Demos.
+- [Orrow — an open world built by 1,600 agents in a week](https://fablelist.000ooo.ooo/w/orrow-an-open-world-built-by-1-600/): by @jsnnsa, 7,147 likes, 3D Worlds & Scenes. A huge browser world built in one week by over 1,600 Fable 5.2 agents. Every asset is made with code, there are hundreds of places with their own stories, it takes dozens of hours to see it all, and it still loads in seconds.
+- [Claude App on a Blender laptop](https://fablelist.000ooo.ooo/w/claude-app-on-a-blender-laptop/): by @rileybrown, 7,080 likes, 3D Worlds & Scenes. One prompt built the whole room in Blender and rendered it in 4K. This is the web page shown on the laptop screen.
+- ["Show me your best video"](https://fablelist.000ooo.ooo/w/show-me-your-best-video/): by @suna_gaku, 6,760 likes, Video Demos.
+- [Painting a copy in code — "the original has a blotch here, mine doesn't"](https://fablelist.000ooo.ooo/w/painting-a-copy-in-code-the-original-has/): by @yohakutoink, 6,473 likes, Video Demos.
+- [Emberwick — a pixel metroidvania](https://fablelist.000ooo.ooo/w/emberwick-a-pixel-metroidvania/): by @xikhar, 6,314 likes, Games. A playable pixel metroidvania demo made in a day with Fable 5.2 and fal MCP. It runs in the browser with no game engine, no libraries and no sprites: everything is procedural and rendered as pixels in real time with WebGL2.
+- [Claudia Gallery](https://fablelist.000ooo.ooo/w/claudia-gallery/): by @anabology, 5,601 likes, Web Pages & Tools. "Make the video of your dreams" — two shots, 9 hours.
+- [A mobile-game style lobby screen with a Tripo 3D model](https://fablelist.000ooo.ooo/w/a-mobile-game-style-lobby-screen-with-a/): by @Dstudio_ai, 5,404 likes, Video Demos.
+- [Playing any song with 64 recorded notes of one voice](https://fablelist.000ooo.ooo/w/playing-any-song-with-64-recorded-notes-of/): by @aj_dev_smith, 5,307 likes, Video Demos.
+- [Fable 5.2 tries to describe algebraic quantum gravity without using words](https://fablelist.000ooo.ooo/w/fable-5-2-tries-to-describe-algebraic-quantum/): by @cammakingminds, 5,075 likes, Video Demos.
+- [Pixel-art Gaussian splats](https://fablelist.000ooo.ooo/w/pixel-art-gaussian-splats-291/): by @JungleSilicon, 5,015 likes, Video Demos.
+- [One prompt: make the most uncomfortable video you can](https://fablelist.000ooo.ooo/w/one-prompt-make-the-most-uncomfortable-video-you/): by @matabee_GTO, 5,008 likes, Video Demos.
+- [Small Magic — wizard sandbox](https://fablelist.000ooo.ooo/w/small-magic-wizard-sandbox/): by @BlendiByl, 4,783 likes, Games. Built in one day: 7 spells, about 1,800 destructible physics pieces, no models or textures, open source.
+- [Robotics Lab](https://fablelist.000ooo.ooo/w/robotics-lab/): by @0xMovez, 4,713 likes, Web Pages & Tools. Eight real boards (Arduino Uno, Raspberry Pi 4…) in 3D: place chips, solder them in, wire real circuits.
+- [Three Fable 5.2 agents build a computer in 7h41m](https://fablelist.000ooo.ooo/w/three-fable-5-2-agents-build-a-computer/): by @MrTacticalX, 4,556 likes, Video Demos.
+- [omw: a castle valley in oil brush strokes](https://fablelist.000ooo.ooo/w/omw-a-castle-valley-in-oil-brush-strokes/): by @__morse, 4,456 likes, Games. The "omw" pixel-art post by @de5imulate rebuilt as a playable three.js game in the browser, rendered like an oil painting.
+- [Fable 5.2 creates its own voice in Python](https://fablelist.000ooo.ooo/w/fable-5-2-creates-its-own-voice-in/): by @kevin_t_ngo, 4,420 likes, Video Demos.
+- [Atlas + Fable 5.2 + three.js](https://fablelist.000ooo.ooo/w/atlas-fable-5-2-three-js/): by @XRarchitect, 4,411 likes, Video Demos.
+- [Asking Fable 5.2 what it would mean if P=NP — answered as a video](https://fablelist.000ooo.ooo/w/asking-fable-5-2-what-it-would-mean/): by @imjustnewatai, 4,341 likes, Video Demos.
+- [House Bangers generator](https://fablelist.000ooo.ooo/w/house-bangers-generator/): by @deedydas, 4,048 likes, Web Pages & Tools. It learned music theory, tries thousands of patterns per instrument and arranges the best into a 72-bar house track. Sound on.
+- [A Pacific Rim-style 3D fight scene built in Blender, animated with Higgsfield HappyWan](https://fablelist.000ooo.ooo/w/a-pacific-rim-style-3d-fight-scene-built/): by @mattshumer_, 4,000 likes, Video Demos.
+- [One week and $6,528 of Fable 5.2 tokens: a game built from scratch in Unreal Engine 5.9](https://fablelist.000ooo.ooo/w/one-week-and-6-528-of-fable-5/): by @Stefan_3D_AI, 3,918 likes, Video Demos.
+- [A video made to make you smile](https://fablelist.000ooo.ooo/w/a-video-made-to-make-you-smile/): by @shiromamono, 3,838 likes, Video Demos.
+- [Crimson Loong](https://fablelist.000ooo.ooo/w/crimson-loong/): by @chetaslua, 3,743 likes, Animation & Film. A 90-second dragon film in three.js, pure code with no external assets.
+- [A character engine: switch character, style, pose and attitude in an instant](https://fablelist.000ooo.ooo/w/a-character-engine-switch-character-style-pose-and/): by @iamdavidhill, 3,692 likes, Video Demos.
+- [A 6M-parameter chatbot on a Game Boy cartridge](https://fablelist.000ooo.ooo/w/a-6m-parameter-chatbot-on-a-game-boy/): by @timhwang, 3,396 likes, Video Demos.
+- [Serpent's Sun — a huge Bronze Age MMORPG world](https://fablelist.000ooo.ooo/w/serpent-s-sun-a-huge-bronze-age-mmorpg/): by @Izkimar, 3,332 likes, Games. An MMORPG world so big its author has explored it for 10+ hours and barely scratched the surface: Morrowind meets Conan in a Bronze Age world built on a fallen star-age civilization, with no rails and no handholding. Built with Fable 5.2 + Spawn, playable in the browser.
+- [The history of computer graphics, animated](https://fablelist.000ooo.ooo/w/the-history-of-computer-graphics-animated/): by @aollivier82, 3,214 likes, Video Demos.
+- [Tennis](https://fablelist.000ooo.ooo/w/tennis/): by @photonstorm, 3,128 likes, Games. Asked to "go wild" making a game, it returned what looks like a Pong clone — until you play it.
+- [Age of Dragon, an open world by a non-coder](https://fablelist.000ooo.ooo/w/age-of-dragon-an-open-world-by-a/): by @M__Houser, 2,800 likes, Video Demos.
+- [Brushwild: a procedural open-world RPG](https://fablelist.000ooo.ooo/w/brushwild-a-procedural-open-world-rpg/): by @kevin_t_ngo, 2,703 likes, Games. A procedural open-world action RPG in a single ~300kB HTML file. Every pixel is drawn by shaders in a pen and coloured-pencil style. Three classes, skill trees, loot, towns and dungeons, playable on desktop or phone.
+
+## Prompts
+
+- [Claude Fable 5.2 prompts: SuperHeavy Skill](https://fablelist.000ooo.ooo/prompts/): 210 prompts reconstructed by Fable List from the code or video of these works, packaged as one Claude Skill. Price: $9 one-time (not a subscription), 14-day refund, instant download, free updates. Works in Claude Code and Claude.ai.
+- 38 creators published their own prompts for free; each of those work pages links to the original post.
+- [Pricing](https://fablelist.000ooo.ooo/pricing.md)
+
+## Optional
+
+- [All works as JSON](https://github.com/fengyiqicoder/awesome-fable-5.2/blob/main/data/works.json)
+- [Sitemap](https://fablelist.000ooo.ooo/sitemap.xml)
